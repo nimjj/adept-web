@@ -1,0 +1,75 @@
+@keyframes pulse-dot { 0%, 100% { opacity: 1; box-shadow: 0 0 8px var(--green-bright); } 50% { opacity: 0.55; box-shadow: 0 0 18px var(--green-bright); } }
+@keyframes pulse-dot--v1 { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.85); } }
+@keyframes rta-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+@keyframes pulseDot { 0%, 100% { box-shadow: rgba(151, 71, 255, 0.45) 0px 0px 0px 0px; } 50% { box-shadow: rgba(151, 71, 255, 0.12) 0px 0px 0px 6px; } }
+@keyframes pulseDot--v1 { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(0.8); } }
+@keyframes fadeIn { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes fadeIn--v1 { 100% { opacity: 1; } }
+@keyframes fadeSlideUp { 0% { opacity: 0; transform: translateY(18px); } 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes fadeSlideUp--v1 { 0% { opacity: 0; transform: translateY(20px); } 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes fadeSlideUp--v2 { 0% { opacity: 0; transform: translateY(22px); } 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes fadeSlideDown { 0% { opacity: 0; transform: translateY(-12px); } 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes fadeUp { 0% { opacity: 0; transform: translateY(20px); } 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes fadeUp--v1 { 0% { opacity: 0; transform: translateY(22px); } 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes fadeUp--v2 { 0% { opacity: 0; transform: translateY(24px); } 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes fadeDown { 0% { opacity: 0; transform: translateY(-14px); } 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes fadeDown--v1 { 0% { opacity: 0; transform: translateY(-16px); } 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes ctaGlow { 0%, 100% { box-shadow: rgba(192, 38, 211, 0.35) 0px 0px 0px 0px, rgba(139, 92, 246, 0.4) 0px 8px 30px; } 50% { box-shadow: rgba(192, 38, 211, 0.35) 0px 0px 28px 6px, rgba(139, 92, 246, 0.4) 0px 8px 30px; } }
+@keyframes rmIn { 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes rmLineGrow { 100% { transform: scaleX(1); } }
+@keyframes rmStepIn { 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes rmIconPulse { 0%, 100% { box-shadow: rgba(124, 58, 237, 0.32) 0px 10px 26px; } 50% { box-shadow: rgba(124, 58, 237, 0.5) 0px 10px 30px, rgba(192, 38, 255, 0.08) 0px 0px 0px 7px; } }
+@keyframes post-gallery-scale-in { 0% { transform: scale(1.1); } 100% { transform: scale(1); } }
+@keyframes txhPulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(1.6); } }
+@keyframes rpa-pulse-dot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.4); } }
+@keyframes gai-breathe { 0%, 100% { box-shadow: rgba(138, 43, 226, 0.1) 0px 0px 0px 12px, rgba(138, 43, 226, 0.05) 0px 0px 0px 24px; } 50% { box-shadow: rgba(192, 38, 255, 0.13) 0px 0px 0px 18px, rgba(192, 38, 255, 0.05) 0px 0px 0px 36px; } }
+@keyframes gai-spin-cw { 0% { transform: translate(-50%, -50%) rotate(0deg); } 100% { transform: translate(-50%, -50%) rotate(360deg); } }
+@keyframes gai-spin-ccw { 0% { transform: translate(-50%, -50%) rotate(0deg); } 100% { transform: translate(-50%, -50%) rotate(-360deg); } }
+@keyframes gai-dot-pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.6); opacity: 0.45; } }
+@keyframes lm-scroll-left { 0% { transform: translateX(0px); } 100% { transform: translateX(-50%); } }
+@keyframes lm-scroll-right { 0% { transform: translateX(-50%); } 100% { transform: translateX(0px); } }
+@keyframes ringPulse2 { 0%, 100% { opacity: 0.3; transform: scale(1); } 50% { opacity: 0.7; transform: scale(1.02); } }
+@keyframes ringPulse3 { 0%, 100% { opacity: 0.1; transform: scale(1); } 50% { opacity: 0.3; transform: scale(1.03); } }
+@keyframes spinArc { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+@keyframes circleIn { 0% { opacity: 0; transform: scale(0.7) translateY(30px); } 100% { opacity: 1; transform: scale(1) translateY(0px); } }
+@keyframes okrLiveDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+@keyframes okrIn { 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes okrFill { 100% { width: var(--w); } }
+@keyframes flow { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -40; } }
+@keyframes flowVertical { 0% { top: -30px; } 100% { top: 100%; } }
+@keyframes wv-anim { 0% { height: var(--min-h,6px); opacity: 0.55; } 100% { height: var(--max-h,42px); opacity: 1; } }
+@keyframes blink-cur { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.15; } }
+@keyframes glow-green { 0% { box-shadow: rgba(34, 197, 94, 0.15) 0px 0px 10px; } 100% { box-shadow: rgba(34, 197, 94, 0.4) 0px 0px 26px; } }
+@keyframes glow-red { 0% { box-shadow: rgba(239, 68, 68, 0.15) 0px 0px 10px; } 100% { box-shadow: rgba(239, 68, 68, 0.42) 0px 0px 26px; } }
+@keyframes mltFill { 100% { width: var(--w, 30%); } }
+@keyframes mltCardIn { 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes mltStatIn { 100% { opacity: 1; } }
+@keyframes flowMove { 0% { left: -30px; } 100% { left: 100%; } }
+@keyframes ai-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+@keyframes aadi-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+@keyframes psr-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+@keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes blink--v1 { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+@keyframes moveRight { 0% { transform: translateX(-50%); } 100% { transform: translateX(0px); } }
+@keyframes moveLeft { 0% { transform: translateX(0px); } 100% { transform: translateX(-50%); } }
+@keyframes arch-spin { 100% { transform: rotate(360deg); } }
+@keyframes pulse-purple { 0% { transform: scale(1) translate(0px, 0px); opacity: 0.7; } 100% { transform: scale(1.15) translate(-20px, 20px); opacity: 1; } }
+@keyframes float-arrow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(8px); } }
+@keyframes cta-pulse { 0% { opacity: 0.9; transform: translate(-50%, -50%) scale(0.85); } 100% { opacity: 0; transform: translate(-50%, -50%) scale(1.3); } }
+@keyframes cardIn { 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes barGrow { 0% { transform: scaleY(0); opacity: 0; } 100% { transform: scaleY(1); opacity: 1; } }
+@keyframes pulse { 0% { transform: scale(1, 1); } 50% { transform: scale(1.1, 1.1); } 100% { transform: scale(1, 1); } }
+@keyframes fadeInUp { 0% { transform: translateY(20px); opacity: 0; } 100% { transform: translateY(0px); opacity: 1; } }
+@keyframes pulse-green { 0%, 100% { box-shadow: rgba(16, 185, 129, 0.4) 0px 0px 0px 0px; } 50% { box-shadow: rgba(16, 185, 129, 0) 0px 0px 0px 5px; } }
+@keyframes stepSlideIn { 100% { opacity: 1; transform: translateX(0px); } }
+@keyframes podPulse { 0%, 100% { box-shadow: rgba(250, 204, 21, 0.45) 0px 0px 0px 0px; } 50% { box-shadow: rgba(250, 204, 21, 0) 0px 0px 0px 4px; } }
+@keyframes podFadeIn { 0% { opacity: 0; transform: scale(0.7); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes barFill { 100% { width: 78%; } }
+@keyframes drawLine { 100% { stroke-dashoffset: 0; } }
+@keyframes fadeScale { 0% { opacity: 0; transform: scale(0.85); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes eaIn { 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes eaCardIn { 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes pcGlowPulse { 0%, 100% { opacity: 0.8; transform: translateX(-50%) scale(1); } 50% { opacity: 1; transform: translateX(-50%) scale(1.08); } }
+@keyframes pcIn { 100% { opacity: 1; transform: translateY(0px); } }
+@keyframes glowPulse { 0%, 100% { opacity: 0.8; transform: translateX(-50%) scale(1); } 50% { opacity: 1; transform: translateX(-50%) scale(1.08); } }
+@keyframes gf-pulse { 0%, 100% { box-shadow: rgba(37, 99, 235, 0.25) 0px 0px 0px 4px; } 50% { box-shadow: rgba(37, 99, 235, 0.1) 0px 0px 0px 8px; } }
