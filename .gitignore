@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local verification scratch (screenshots, live snapshots, logs)
+/.gen/*
+!/.gen/assets.json
+!/.gen/keyframes.json
+
+# keep the documented env template
+!.env.example

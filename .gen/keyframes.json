@@ -1,0 +1,601 @@
+{
+ "pulse-dot": [
+  {
+   "body": "0%, 100% { opacity: 1; box-shadow: 0 0 8px var(--green-bright); } 50% { opacity: 0.55; box-shadow: 0 0 18px var(--green-bright); } }",
+   "owners": [
+    "cognitive-ai:sections"
+   ]
+  },
+  {
+   "body": "0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.85); } }",
+   "owners": [
+    "devops-cloud:sections"
+   ]
+  }
+ ],
+ "rta-blink": [
+  {
+   "body": "0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }",
+   "owners": [
+    "contact-center:sections",
+    "platform-reliability:sections"
+   ]
+  }
+ ],
+ "pulseDot": [
+  {
+   "body": "0%, 100% { box-shadow: rgba(151, 71, 255, 0.45) 0px 0px 0px 0px; } 50% { box-shadow: rgba(151, 71, 255, 0.12) 0px 0px 0px 6px; } }",
+   "owners": [
+    "enterprise-web-app:sections"
+   ]
+  },
+  {
+   "body": "0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(0.8); } }",
+   "owners": [
+    "devops-cloud:sections"
+   ]
+  }
+ ],
+ "fadeIn": [
+  {
+   "body": "0% { opacity: 0; } 100% { opacity: 1; } }",
+   "owners": [
+    "devops-cloud:sections",
+    "okr-strategy:sections"
+   ]
+  },
+  {
+   "body": "100% { opacity: 1; } }",
+   "owners": [
+    "devops-cloud:sections",
+    "okr-strategy:sections"
+   ]
+  }
+ ],
+ "fadeSlideUp": [
+  {
+   "body": "0% { opacity: 0; transform: translateY(18px); } 100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "devops-cloud:sections",
+    "okr-strategy:sections"
+   ]
+  },
+  {
+   "body": "0% { opacity: 0; transform: translateY(20px); } 100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "devops-cloud:sections",
+    "okr-strategy:sections"
+   ]
+  },
+  {
+   "body": "0% { opacity: 0; transform: translateY(22px); } 100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "okr-strategy:sections"
+   ]
+  }
+ ],
+ "fadeSlideDown": [
+  {
+   "body": "0% { opacity: 0; transform: translateY(-12px); } 100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "devops-cloud:sections",
+    "okr-strategy:sections"
+   ]
+  }
+ ],
+ "fadeUp": [
+  {
+   "body": "0% { opacity: 0; transform: translateY(20px); } 100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "devops-cloud:sections",
+    "financial-services:sections"
+   ]
+  },
+  {
+   "body": "0% { opacity: 0; transform: translateY(22px); } 100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "okr-strategy:sections",
+    "financial-services:sections"
+   ]
+  },
+  {
+   "body": "0% { opacity: 0; transform: translateY(24px); } 100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "devops-cloud:sections"
+   ]
+  }
+ ],
+ "fadeDown": [
+  {
+   "body": "0% { opacity: 0; transform: translateY(-14px); } 100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "devops-cloud:sections",
+    "okr-strategy:sections"
+   ]
+  },
+  {
+   "body": "0% { opacity: 0; transform: translateY(-16px); } 100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "okr-strategy:sections",
+    "financial-services:sections"
+   ]
+  }
+ ],
+ "ctaGlow": [
+  {
+   "body": "0%, 100% { box-shadow: rgba(192, 38, 211, 0.35) 0px 0px 0px 0px, rgba(139, 92, 246, 0.4) 0px 8px 30px; } 50% { box-shadow: rgba(192, 38, 211, 0.35) 0px 0px 28px 6px, rgba(139, 92, 246, 0.4) 0px 8px 30px; } }",
+   "owners": [
+    "okr-strategy:sections",
+    "financial-services:sections"
+   ]
+  }
+ ],
+ "rmIn": [
+  {
+   "body": "100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "okr-strategy:sections",
+    "financial-services:sections"
+   ]
+  }
+ ],
+ "rmLineGrow": [
+  {
+   "body": "100% { transform: scaleX(1); } }",
+   "owners": [
+    "okr-strategy:sections",
+    "financial-services:sections"
+   ]
+  }
+ ],
+ "rmStepIn": [
+  {
+   "body": "100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "okr-strategy:sections",
+    "financial-services:sections"
+   ]
+  }
+ ],
+ "rmIconPulse": [
+  {
+   "body": "0%, 100% { box-shadow: rgba(124, 58, 237, 0.32) 0px 10px 26px; } 50% { box-shadow: rgba(124, 58, 237, 0.5) 0px 10px 30px, rgba(192, 38, 255, 0.08) 0px 0px 0px 7px; } }",
+   "owners": [
+    "okr-strategy:sections",
+    "financial-services:sections"
+   ]
+  }
+ ],
+ "post-gallery-scale-in": [
+  {
+   "body": "0% { transform: scale(1.1); } 100% { transform: scale(1); } }",
+   "owners": [
+    "job-java-dev:job",
+    "job-senior-1:job",
+    "job-senior-2:job"
+   ]
+  }
+ ],
+ "txhPulse": [
+  {
+   "body": "0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(1.6); } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "rpa-pulse-dot": [
+  {
+   "body": "0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.4); } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "gai-breathe": [
+  {
+   "body": "0%, 100% { box-shadow: rgba(138, 43, 226, 0.1) 0px 0px 0px 12px, rgba(138, 43, 226, 0.05) 0px 0px 0px 24px; } 50% { box-shadow: rgba(192, 38, 255, 0.13) 0px 0px 0px 18px, rgba(192, 38, 255, 0.05) 0px 0px 0px 36px; } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "gai-spin-cw": [
+  {
+   "body": "0% { transform: translate(-50%, -50%) rotate(0deg); } 100% { transform: translate(-50%, -50%) rotate(360deg); } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "gai-spin-ccw": [
+  {
+   "body": "0% { transform: translate(-50%, -50%) rotate(0deg); } 100% { transform: translate(-50%, -50%) rotate(-360deg); } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "gai-dot-pulse": [
+  {
+   "body": "0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.6); opacity: 0.45; } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "lm-scroll-left": [
+  {
+   "body": "0% { transform: translateX(0px); } 100% { transform: translateX(-50%); } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "lm-scroll-right": [
+  {
+   "body": "0% { transform: translateX(-50%); } 100% { transform: translateX(0px); } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "ringPulse2": [
+  {
+   "body": "0%, 100% { opacity: 0.3; transform: scale(1); } 50% { opacity: 0.7; transform: scale(1.02); } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "ringPulse3": [
+  {
+   "body": "0%, 100% { opacity: 0.1; transform: scale(1); } 50% { opacity: 0.3; transform: scale(1.03); } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "spinArc": [
+  {
+   "body": "0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "circleIn": [
+  {
+   "body": "0% { opacity: 0; transform: scale(0.7) translateY(30px); } 100% { opacity: 1; transform: scale(1) translateY(0px); } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "okrLiveDot": [
+  {
+   "body": "0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "okrIn": [
+  {
+   "body": "100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "okrFill": [
+  {
+   "body": "100% { width: var(--w); } }",
+   "owners": [
+    "home:sections"
+   ]
+  }
+ ],
+ "flow": [
+  {
+   "body": "0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -40; } }",
+   "owners": [
+    "cognitive-ai:sections"
+   ]
+  }
+ ],
+ "flowVertical": [
+  {
+   "body": "0% { top: -30px; } 100% { top: 100%; } }",
+   "owners": [
+    "cognitive-ai:sections"
+   ]
+  }
+ ],
+ "wv-anim": [
+  {
+   "body": "0% { height: var(--min-h,6px); opacity: 0.55; } 100% { height: var(--max-h,42px); opacity: 1; } }",
+   "owners": [
+    "cognitive-ai:sections"
+   ]
+  }
+ ],
+ "blink-cur": [
+  {
+   "body": "0%, 100% { opacity: 0.9; } 50% { opacity: 0.15; } }",
+   "owners": [
+    "cognitive-ai:sections"
+   ]
+  }
+ ],
+ "glow-green": [
+  {
+   "body": "0% { box-shadow: rgba(34, 197, 94, 0.15) 0px 0px 10px; } 100% { box-shadow: rgba(34, 197, 94, 0.4) 0px 0px 26px; } }",
+   "owners": [
+    "cognitive-ai:sections"
+   ]
+  }
+ ],
+ "glow-red": [
+  {
+   "body": "0% { box-shadow: rgba(239, 68, 68, 0.15) 0px 0px 10px; } 100% { box-shadow: rgba(239, 68, 68, 0.42) 0px 0px 26px; } }",
+   "owners": [
+    "cognitive-ai:sections"
+   ]
+  }
+ ],
+ "mltFill": [
+  {
+   "body": "100% { width: var(--w, 30%); } }",
+   "owners": [
+    "cognitive-ai:sections"
+   ]
+  }
+ ],
+ "mltCardIn": [
+  {
+   "body": "100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "cognitive-ai:sections"
+   ]
+  }
+ ],
+ "mltStatIn": [
+  {
+   "body": "100% { opacity: 1; } }",
+   "owners": [
+    "cognitive-ai:sections"
+   ]
+  }
+ ],
+ "flowMove": [
+  {
+   "body": "0% { left: -30px; } 100% { left: 100%; } }",
+   "owners": [
+    "cognitive-ai:sections"
+   ]
+  }
+ ],
+ "ai-blink": [
+  {
+   "body": "0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }",
+   "owners": [
+    "contact-center:sections"
+   ]
+  }
+ ],
+ "aadi-blink": [
+  {
+   "body": "0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }",
+   "owners": [
+    "contact-center:sections"
+   ]
+  }
+ ],
+ "psr-blink": [
+  {
+   "body": "0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }",
+   "owners": [
+    "contact-center:sections"
+   ]
+  }
+ ],
+ "blink": [
+  {
+   "body": "0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }",
+   "owners": [
+    "enterprise-automation:sections"
+   ]
+  },
+  {
+   "body": "0%, 100% { opacity: 1; } 50% { opacity: 0; } }",
+   "owners": [
+    "enterprise-automation:sections"
+   ]
+  }
+ ],
+ "moveRight": [
+  {
+   "body": "0% { transform: translateX(-50%); } 100% { transform: translateX(0px); } }",
+   "owners": [
+    "enterprise-automation:sections"
+   ]
+  }
+ ],
+ "moveLeft": [
+  {
+   "body": "0% { transform: translateX(0px); } 100% { transform: translateX(-50%); } }",
+   "owners": [
+    "enterprise-automation:sections"
+   ]
+  }
+ ],
+ "arch-spin": [
+  {
+   "body": "100% { transform: rotate(360deg); } }",
+   "owners": [
+    "enterprise-automation:sections"
+   ]
+  }
+ ],
+ "pulse-purple": [
+  {
+   "body": "0% { transform: scale(1) translate(0px, 0px); opacity: 0.7; } 100% { transform: scale(1.15) translate(-20px, 20px); opacity: 1; } }",
+   "owners": [
+    "enterprise-automation:sections"
+   ]
+  }
+ ],
+ "float-arrow": [
+  {
+   "body": "0%, 100% { transform: translateY(0px); } 50% { transform: translateY(8px); } }",
+   "owners": [
+    "enterprise-automation:sections"
+   ]
+  }
+ ],
+ "cta-pulse": [
+  {
+   "body": "0% { opacity: 0.9; transform: translate(-50%, -50%) scale(0.85); } 100% { opacity: 0; transform: translate(-50%, -50%) scale(1.3); } }",
+   "owners": [
+    "enterprise-automation:sections"
+   ]
+  }
+ ],
+ "cardIn": [
+  {
+   "body": "100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "enterprise-web-app:sections"
+   ]
+  }
+ ],
+ "barGrow": [
+  {
+   "body": "0% { transform: scaleY(0); opacity: 0; } 100% { transform: scaleY(1); opacity: 1; } }",
+   "owners": [
+    "enterprise-web-app:sections"
+   ]
+  }
+ ],
+ "pulse": [
+  {
+   "body": "0% { transform: scale(1, 1); } 50% { transform: scale(1.1, 1.1); } 100% { transform: scale(1, 1); } }",
+   "owners": [
+    "devops-cloud:sections"
+   ]
+  }
+ ],
+ "fadeInUp": [
+  {
+   "body": "0% { transform: translateY(20px); opacity: 0; } 100% { transform: translateY(0px); opacity: 1; } }",
+   "owners": [
+    "devops-cloud:sections"
+   ]
+  }
+ ],
+ "pulse-green": [
+  {
+   "body": "0%, 100% { box-shadow: rgba(16, 185, 129, 0.4) 0px 0px 0px 0px; } 50% { box-shadow: rgba(16, 185, 129, 0) 0px 0px 0px 5px; } }",
+   "owners": [
+    "devops-cloud:sections"
+   ]
+  }
+ ],
+ "stepSlideIn": [
+  {
+   "body": "100% { opacity: 1; transform: translateX(0px); } }",
+   "owners": [
+    "devops-cloud:sections"
+   ]
+  }
+ ],
+ "podPulse": [
+  {
+   "body": "0%, 100% { box-shadow: rgba(250, 204, 21, 0.45) 0px 0px 0px 0px; } 50% { box-shadow: rgba(250, 204, 21, 0) 0px 0px 0px 4px; } }",
+   "owners": [
+    "devops-cloud:sections"
+   ]
+  }
+ ],
+ "podFadeIn": [
+  {
+   "body": "0% { opacity: 0; transform: scale(0.7); } 100% { opacity: 1; transform: scale(1); } }",
+   "owners": [
+    "devops-cloud:sections"
+   ]
+  }
+ ],
+ "barFill": [
+  {
+   "body": "100% { width: 78%; } }",
+   "owners": [
+    "devops-cloud:sections"
+   ]
+  }
+ ],
+ "drawLine": [
+  {
+   "body": "100% { stroke-dashoffset: 0; } }",
+   "owners": [
+    "devops-cloud:sections"
+   ]
+  }
+ ],
+ "fadeScale": [
+  {
+   "body": "0% { opacity: 0; transform: scale(0.85); } 100% { opacity: 1; transform: scale(1); } }",
+   "owners": [
+    "okr-strategy:sections"
+   ]
+  }
+ ],
+ "eaIn": [
+  {
+   "body": "100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "okr-strategy:sections"
+   ]
+  }
+ ],
+ "eaCardIn": [
+  {
+   "body": "100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "okr-strategy:sections"
+   ]
+  }
+ ],
+ "pcGlowPulse": [
+  {
+   "body": "0%, 100% { opacity: 0.8; transform: translateX(-50%) scale(1); } 50% { opacity: 1; transform: translateX(-50%) scale(1.08); } }",
+   "owners": [
+    "okr-strategy:sections"
+   ]
+  }
+ ],
+ "pcIn": [
+  {
+   "body": "100% { opacity: 1; transform: translateY(0px); } }",
+   "owners": [
+    "okr-strategy:sections"
+   ]
+  }
+ ],
+ "glowPulse": [
+  {
+   "body": "0%, 100% { opacity: 0.8; transform: translateX(-50%) scale(1); } 50% { opacity: 1; transform: translateX(-50%) scale(1.08); } }",
+   "owners": [
+    "financial-services:sections"
+   ]
+  }
+ ],
+ "gf-pulse": [
+  {
+   "body": "0%, 100% { box-shadow: rgba(37, 99, 235, 0.25) 0px 0px 0px 4px; } 50% { box-shadow: rgba(37, 99, 235, 0.1) 0px 0px 0px 8px; } }",
+   "owners": [
+    "about-us:sections"
+   ]
+  }
+ ]
+}
